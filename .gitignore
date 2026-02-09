@@ -205,3 +205,41 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+build/
+dist/
+
+# ---- Virtual env ----
+venv/
+.venv/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- OS / Editor ----
+.DS_Store
+.vscode/
+.idea/
+
+# ---- Logs ----
+*.log
+
+# ---- Secrets / env ----
+.env
+*.env
+
+# ---- Large / local-only files (optional) ----
+# If these datasets are big, consider ignoring raw and keeping only exports + a small sample.
+# data/raw/
+# data/processed/
+
+# If you generate local DB dumps
+*.dump
+*.sql.gz
